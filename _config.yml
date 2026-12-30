@@ -1,0 +1,9 @@
+title: 9th Life
+description: Campaign blog
+theme: minima
+baseurl: "/9thlife"
+url: "https://sgtlunchmeat.github.io"
+
+permalink: /:year/:month/:day/:title/
+
+markdown: kramdown
