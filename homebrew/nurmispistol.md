@@ -1,3 +1,6 @@
+---
+title: Nurmi's Magic Pistol Side Effects
+---
 # **Nurmi’s Magic Pistol: Side Effects Table**
 
 **Balancing Unlimited Ammunition:** This arcane firearm draws raw ether directly from the Astral Sea to conjure endless shots without powder, bullets, or reloading. Because its containment chamber lacks a pressure regulator, every discharge risks an unpredictable magical surge.
