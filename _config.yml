@@ -6,8 +6,9 @@ url: "https://sgtlunchmeat.github.io"
 
 permalink: /:year/:month/:day/:title/
 
-header_pages:
-  - index.md
-  - homebrew/index.md
-
 markdown: kramdown
+
+minima:
+  header_pages:
+    - index.md
+    - homebrew/index.md
