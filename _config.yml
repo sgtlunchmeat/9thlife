@@ -1,5 +1,5 @@
 title: 9th Life
-description: Campaign blog
+description: Starjammer Campaign blog and homebrew content
 theme: minima
 baseurl: "/9thlife"
 url: "https://sgtlunchmeat.github.io"
@@ -7,8 +7,6 @@ url: "https://sgtlunchmeat.github.io"
 permalink: /:year/:month/:day/:title/
 
 markdown: kramdown
-
-layout: home
 
 minima:
   header_pages:
