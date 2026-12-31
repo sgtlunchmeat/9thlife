@@ -1,13 +1,13 @@
 ---
-title: Nurmi's Magic Pistol
+title: Nurmi's Astral Pistol
 ---
-# **Nurmi’s Magic Pistol**
+# **Nurmi’s Astral Pistol**
 
 <p align="center">
   <img src="/9thlife/assets/nurmisgun.jpg" alt="Nurmi's Magic Pistol" width="800">
 </p>
 
-The pistol is specifically linked to Nurmi's Astral Essence and cannot be attuned by a different creature
+The pistol is specifically linked to Nurmi's astral essence and cannot be attuned by a different creature
 
 **Balancing Unlimited Ammunition:** This arcane firearm draws raw ether directly from the Astral Sea to conjure endless shots without powder, bullets, or reloading. Because its containment chamber lacks a pressure regulator, every discharge risks an unpredictable magical surge.
 
