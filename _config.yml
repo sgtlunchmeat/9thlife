@@ -11,3 +11,7 @@ markdown: kramdown
 ---
 layout: home
 ---
+
+minima:
+  header_pages:
+    - none.md
