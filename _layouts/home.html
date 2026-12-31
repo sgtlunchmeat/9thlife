@@ -1,0 +1,32 @@
+---
+layout: default
+---
+<div class="home">
+
+  {% if site.posts.size > 0 %}
+    <h2 class="post-list-heading">Posts</h2>
+    <ul class="post-list">
+      {% for post in site.posts %}
+        <li>
+          <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
+          <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  <h2 class="post-list-heading">Homebrew</h2>
+  <ul class="post-list">
+    {% assign brews = site.pages | where_exp: "item", "item.path contains 'homebrew/'" | sort: "path" %}
+    {% for item in brews %}
+      {% unless item.path == "homebrew/index.md" %}
+        {% if item.title %}
+          <li>
+            <h3><a class="post-link" href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3>
+          </li>
+        {% endif %}
+      {% endunless %}
+    {% endfor %}
+  </ul>
+
+</div>

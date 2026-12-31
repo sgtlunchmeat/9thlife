@@ -8,7 +8,6 @@ permalink: /:year/:month/:day/:title/
 
 markdown: kramdown
 
-minima:
-  header_pages:
-    - index.md
-    - homebrew/index.md
+---
+layout: home
+---
