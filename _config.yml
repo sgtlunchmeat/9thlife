@@ -8,6 +8,3 @@ permalink: /:year/:month/:day/:title/
 
 markdown: kramdown
 
-minima:
-  header_pages:
-    - none.md
