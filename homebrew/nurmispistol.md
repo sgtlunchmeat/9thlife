@@ -13,7 +13,7 @@ The pistol is specifically linked to Nurmi's astral essence and cannot be attune
 
 ## **Pistol Rules**
 
-* **+1 to hit, 1d10 Psychic damage** .
+* **+1 to hit, 1d10 Psychic damage**
 * **Standard Volatility:** Roll a d100 whenever you roll a **a natural 1, 7, 13, 17, or 20** on the d20 attack roll with this pistol (resolve the side effect immediately before rolling damage).  
 * **Saving Throws:** Unless stated otherwise, any saving throw required by an effect on this table uses **DC 13**.
 
