@@ -1,7 +1,7 @@
 ---
 title: Nurmi's Astral Pistol
 ---
-# **Nurmi’s Astral Pistol**
+# **Rivet SL-01/NW - Custom Self Loading Astral pistol**
 
 <p align="center">
   <img src="/9thlife/assets/nurmisgun.jpg" alt="Nurmi's Magic Pistol" width="800">
@@ -9,11 +9,12 @@ title: Nurmi's Astral Pistol
 
 The pistol is specifically linked to Nurmi's astral essence and cannot be attuned by a different creature
 
-**Balancing Unlimited Ammunition:** This arcane firearm draws raw ether directly from the Astral Sea to conjure endless shots without powder, bullets, or reloading. Because its containment chamber lacks a pressure regulator, every discharge risks an unpredictable magical surge.
+**Balancing Unlimited Ammunition:** This arcane firearm draws raw ether directly from the Astral Sea to conjure endless bolts of psionic energy without powder, bullets, or reloading. Because its containment chamber lacks a pressure regulator, every discharge risks an unpredictable magical surge.
 
-## **Trigger Rules**
+## **Pistol Rules**
 
-* **Standard Volatility:** Roll a d100 whenever you roll a **1–5** on the d20 attack roll with this pistol (resolve the side effect immediately before rolling damage).  
+* **+1 to hit, 1d10 Psychic damage** .
+* **Standard Volatility:** Roll a d100 whenever you roll a **a natural 1, 7, 13, 17, or 20** on the d20 attack roll with this pistol (resolve the side effect immediately before rolling damage).  
 * **Saving Throws:** Unless stated otherwise, any saving throw required by an effect on this table uses **DC 13**.
 
 | d100 | Wild Magic Side Effect |
