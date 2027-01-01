@@ -17,7 +17,7 @@ The pistol is specifically linked to Nurmi's astral essence and cannot be attune
 * **Standard Volatility:** Roll a d100 whenever you roll a **a natural 1, 7, 13, 17, or 20** on the d20 attack roll with this pistol (resolve the side effect immediately before rolling damage).  
 * **Saving Throws:** Unless stated otherwise, any saving throw required by an effect on this table uses **DC 13**.
 
-| d100 | Wild Magic Side Effect |
+| d100 | Wild Magic Side Effect Table |
 | :---- | :---- |
 | **01** | **Arcane Backfire:** The chamber overloads and detonates in your hand. You take 2d6 force damage, and the pistol is jammed and unusable until you spend an action to vent and clear it. |
 | **02** | **Chamber Lock:** The conjured round fuses inside the barrel. The attack automatically misses, and the pistol cannot fire again until you spend a bonus action making a successful DC 12 Dexterity (Sleight of Hand) or Tinker's Tools check. |
